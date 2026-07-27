@@ -33,6 +33,12 @@ const products = [
     price: 5000,
     image: "https://main-cdn.sbermegamarket.ru/big1/hlr-system/147/137/319/391/125/6/100074664564b0.jpg", 
   },
+{
+    id: 6,
+    name: "Чипсы",
+    price: 20000,
+    image: "https://ir.ozone.ru/s3/multimedia-1-y/9092864626.jpg", 
+  },
 ];
 
 
